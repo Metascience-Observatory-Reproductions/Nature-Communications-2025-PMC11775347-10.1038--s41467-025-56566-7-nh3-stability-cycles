@@ -1,0 +1,267 @@
+{
+  "schema_version": "2.0",
+  "paper_id": "10.1038--s41467-025-56566-7",
+  "run_id": "r_rng_4fbb4bde76602bcf",
+  "paper_metadata": {
+    "authors": "Jingnan Wang, Kaiheng Zhao, Yongbin Yao, Fan Xue, Fei Lu, Wensheng Yan, Fangli Yuan, Xi Wang",
+    "journal": "Nature Communications",
+    "year": 2025,
+    "doi": "10.1038/s41467-025-56566-7",
+    "journal_normalized": "Nature Communications",
+    "authors_list": [
+      {
+        "given": "Jingnan",
+        "family": "Wang",
+        "full": "Jingnan Wang"
+      },
+      {
+        "given": "Kaiheng",
+        "family": "Zhao",
+        "full": "Kaiheng Zhao"
+      },
+      {
+        "given": "Yongbin",
+        "family": "Yao",
+        "full": "Yongbin Yao"
+      },
+      {
+        "given": "Fan",
+        "family": "Xue",
+        "full": "Fan Xue"
+      },
+      {
+        "given": "Fei",
+        "family": "Lu",
+        "full": "Fei Lu"
+      },
+      {
+        "given": "Wensheng",
+        "family": "Yan",
+        "full": "Wensheng Yan"
+      },
+      {
+        "given": "Fangli",
+        "family": "Yuan",
+        "full": "Fangli Yuan"
+      },
+      {
+        "given": "Xi",
+        "family": "Wang",
+        "full": "Xi Wang"
+      }
+    ],
+    "metadata_status": "offline"
+  },
+  "findings": [
+    {
+      "slug": "rng_s_41467_2025_56566_moesm5__fig_3_python_random_42",
+      "producer": "rng_track",
+      "technique": "no_tool_exists",
+      "computed_by": "deterministic_track",
+      "title": "41467_2025_56566_MOESM5_ESM.xlsx sheet Fig. 3, columns 'Faradaic efficiency (%)', 'NH3 yi…",
+      "description": "41467_2025_56566_MOESM5_ESM.xlsx sheet Fig. 3, columns 'Faradaic efficiency (%)', 'NH3 yield rate (mg mgcat-1 h-1)': 109 values in 2 block(s) equal, point for point, in the order the values are stored, an affine image of the draws a Python generator emits after random.seed(42) (largest residual 2.7e-06 of the value range; a chance match this close is expected about 10^-335 times across the whole search). An innocent explanation exists when the figure shows simulated or illustrative data: check whether the paper says so before reading it as measured data.",
+      "location": "41467_2025_56566_MOESM5_ESM.xlsx sheet Fig. 3, columns 'Faradaic efficiency\n (%)', 'NH3 yield rate\n(mg mgcat-1 h-1)', cells W3:W101",
+      "outcome": "problem",
+      "provisional_severity": 3,
+      "severity_is_provisional": true,
+      "impossible": false,
+      "quarantined": true,
+      "quarantine_reason": "rngdetect: a new deterministic detector. A match shows that these values equal the output of a seeded random-number generator; it does not show that the paper presents them as measured data (simulation and illustration figures are legitimate). Synthetic benchmark 18/18, but precision on real papers is not yet measured, so read the figure and its caption before treating this as evidence.",
+      "inputs": {
+        "file": "41467_2025_56566_MOESM5_ESM.xlsx",
+        "page": null,
+        "generator": "python_random:uniform",
+        "seed": 42,
+        "stream_position": 0,
+        "n_values": 109,
+        "n_blocks": 2,
+        "match_kind": "ordered",
+        "tier": 1,
+        "excess_bits": 1114.2,
+        "log10_chance": -335.4,
+        "sheet": "Fig. 3",
+        "column": "Faradaic efficiency\n (%)",
+        "cells": [
+          "W3:W101"
+        ],
+        "cells_exact": true
+      },
+      "reported": {
+        "observed_first_values": [
+          24.85097,
+          23.74502,
+          24.19505,
+          24.10178,
+          25.02565,
+          24.91806,
+          25.30592,
+          23.85649,
+          24.45946,
+          23.75363,
+          24.09355,
+          24.60964,
+          23.74776,
+          24.05791,
+          24.86979,
+          24.68089,
+          24.09679,
+          24.76068,
+          25.15697,
+          23.7117
+        ],
+        "units": "source coordinates"
+      },
+      "computed": {
+        "generated_first_values": [
+          24.850968,
+          23.745019,
+          24.195052,
+          24.101779,
+          25.025648,
+          24.918059,
+          25.305923,
+          23.856489,
+          24.459459,
+          23.753635,
+          24.093548,
+          24.609639,
+          23.747764,
+          24.057907,
+          24.869792,
+          24.680894,
+          24.096793,
+          24.760678,
+          25.156975,
+          23.711697
+        ],
+        "blocks": [
+          {
+            "tier": 1,
+            "kind": "ordered",
+            "generator": "python_random:uniform",
+            "seed": 42,
+            "offset": 0,
+            "n": 99,
+            "obs_start": 0,
+            "obs_end": 99,
+            "axis": "column",
+            "family": "Faradaic efficiency\n (%)",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 2.7391400456630867e-06,
+            "excess_bits": 1114.150036461631,
+            "log10_chance": -335.3925806450693,
+            "loc": null,
+            "scale": null,
+            "a": 23.69999952731833,
+            "b": 1.8000003502781934,
+            "max_abs_resid": 4.886269753257011e-06,
+            "tolerance": 0.0005000000005,
+            "kit_block": "F1B1",
+            "clipped_indices": [],
+            "replay_params": {
+              "a": 23.7,
+              "b": 1.8,
+              "decimals": 1,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 0,
+              "misses_printed_precision_by_steps": null
+            }
+          },
+          {
+            "tier": 2,
+            "kind": "ordered",
+            "generator": "python_random:uniform",
+            "seed": 42,
+            "offset": 90,
+            "n": 10,
+            "obs_start": 90,
+            "obs_end": 100,
+            "axis": "column",
+            "family": "NH3 yield rate\n(mg mgcat-1 h-1)",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 1.291524218510137e-06,
+            "excess_bits": 60.438288301920245,
+            "log10_chance": -18.1937376654655,
+            "loc": null,
+            "scale": null,
+            "a": 93.00000129273653,
+            "b": 3.999999281904906,
+            "max_abs_resid": 5.008982952858787e-06,
+            "tolerance": 5.0000000050000005e-05,
+            "kit_block": "F1B2",
+            "clipped_indices": [],
+            "replay_params": {
+              "a": 93.0,
+              "b": 4.0,
+              "decimals": 0,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 0,
+              "misses_printed_precision_by_steps": null
+            }
+          }
+        ],
+        "n_blocks_not_listed": 0,
+        "replay": "# ---- python_random, seed 42: 2 matched block(s) ----\nimport random\nrandom.seed(42)\n# stream position 0: sheet Fig. 3 Faradaic efficiency\n (%) axis column [family] obs[0:99] (source coordinate units; tier 1, n=99, max|resid|=4.89e-06)\n[random.uniform(23.7, 25.5) for _ in range(99)]\n# stream position 90: sheet Fig. 3 NH3 yield rate\n(mg mgcat-1 h-1) axis column [family] obs[90:100] (source coordinate units; tier 2, n=10, max|resid|=5.01e-06)\n[random.uniform(93, 97) for _ in range(10)]\n",
+        "replay_kit": {
+          "dir": "forensic_review_rng/replay",
+          "blocks": [
+            "F1B1",
+            "F1B2"
+          ],
+          "all_reproduced": true,
+          "python": "109 of 109 claimed values reproduced.",
+          "r": null,
+          "octave": null,
+          "not_replayable": []
+        }
+      },
+      "anchors": [
+        {
+          "kind": "table_cell",
+          "file": "supplementary/41467_2025_56566_MOESM5_ESM.xlsx",
+          "cells": [
+            "W3:W101"
+          ],
+          "label": "Faradaic efficiency\n (%)",
+          "approximate": false,
+          "sheet": "Fig. 3"
+        },
+        {
+          "kind": "table_cell",
+          "file": "supplementary/41467_2025_56566_MOESM5_ESM.xlsx",
+          "cells": [
+            "U93:U102"
+          ],
+          "label": "NH3 yield rate\n(mg mgcat-1 h-1)",
+          "approximate": false,
+          "sheet": "Fig. 3"
+        }
+      ],
+      "notes": "Reproduce with: rngdetect screen '41467_2025_56566_MOESM5_ESM.xlsx' (rngdetect 0.1.0, code 3f0d7aa1d74ca016). The replay in `computed.replay` regenerates the matched values; `computed.blocks` lists every matched block. Matched cells are listed per block in `anchors` (file supplementary/41467_2025_56566_MOESM5_ESM.xlsx, sheet 'Fig. 3').",
+      "reproduction_kind": "no_command_applies",
+      "finding_id": "f_dfad41a76646a0f3",
+      "finding_id_hasher": "1",
+      "severity": 3
+    }
+  ],
+  "channels": {
+    "rng_track": {
+      "state": "ran",
+      "detail": "rngdetect 0.1.0 screened the article XML and 1 supplementary spreadsheet(s). 10.1038--s41467-025-56566-7.xml: 0 table(s) with cells, 0 numeric column(s)/row(s) of 8 or more values searched; 41467_2025_56566_MOESM5_ESM.xlsx: 190023 numeric column(s)/row(s) searched"
+    }
+  },
+  "adjudication": {
+    "ran": false
+  },
+  "provenance": {
+    "pipeline_version": "rngdetect 0.1.0 (code 3f0d7aa1d74ca016)",
+    "analysed_at": "2026-11-13T12:52:59+00:00",
+    "analysed_at_source": "recorded",
+    "backend": "rngdetect"
+  },
+  "paper_title": "Ferromagnetic Fe-TiO2 spin catalysts for enhanced ammonia electrosynthesis"
+}
