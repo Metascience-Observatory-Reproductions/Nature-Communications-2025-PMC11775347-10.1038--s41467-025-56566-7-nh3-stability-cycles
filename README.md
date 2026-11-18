@@ -11,6 +11,10 @@
 
 Wang J., Zhao K., Yao Y., Xue F., Lu F., Yan W., Yuan F., Wang X. "Ferromagnetic Fe-TiO2 spin catalysts for enhanced ammonia electrosynthesis." *Nature Communications* 2025; 16: 1129. [doi:10.1038/s41467-025-56566-7](https://doi.org/10.1038/s41467-025-56566-7) · [Europe PMC](https://europepmc.org/article/PMC/PMC11775347).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The Source Data file (`41467_2025_56566_MOESM5_ESM.xlsx`), sheet `Fig. 3`, block "Fig.3e", holds three columns for cycles 1-100 (sheet rows 3-102): "NH3 yield rate (mg mgcat-1 h-1)", "Faradaic efficiency (%)" and "Current density (mA cm-2)". `fig3e_stability_cycles.csv` transcribes them, with the sheet's own labels.
@@ -150,7 +154,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Acknowledgements). "This work was supported by the Science and Technology Project of Guangdong Province (No. 2020B0101370001, X. W.)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
